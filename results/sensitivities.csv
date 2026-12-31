@@ -1,0 +1,53 @@
+window,case,saving_eur_per_year
+2023,HP store 0 kWh_th,0.0
+2023,HP store 5 kWh_th,62.92
+2023,HP store 10 kWh_th,95.87
+2023,HP store 20 kWh_th,130.62
+2023,HP store 40 kWh_th,160.54
+2023,EV 11 kW overnight,149.4
+2023,EV 3.7 kW overnight,161.78
+2023,EV 11 kW plugged 24 h,110.34
+2023,"battery saving, margin 0 ct",124.73
+2023,"battery saving, margin 2 ct",119.1
+2023,"battery saving, margin 4 ct",113.56
+2023,battery 5 kWh / 2.5 kW saving,80.87
+2023,battery 15 kWh / 7.5 kW saving,147.62
+2024,HP store 0 kWh_th,0.0
+2024,HP store 5 kWh_th,64.9
+2024,HP store 10 kWh_th,95.45
+2024,HP store 20 kWh_th,126.57
+2024,HP store 40 kWh_th,153.36
+2024,EV 11 kW overnight,146.22
+2024,EV 3.7 kW overnight,158.12
+2024,EV 11 kW plugged 24 h,121.72
+2024,"battery saving, margin 0 ct",141.12
+2024,"battery saving, margin 2 ct",135.33
+2024,"battery saving, margin 4 ct",129.69
+2024,battery 5 kWh / 2.5 kW saving,95.11
+2024,battery 15 kWh / 7.5 kW saving,166.12
+2025,HP store 0 kWh_th,0.0
+2025,HP store 5 kWh_th,82.31
+2025,HP store 10 kWh_th,127.51
+2025,HP store 20 kWh_th,175.69
+2025,HP store 40 kWh_th,216.36
+2025,EV 11 kW overnight,142.81
+2025,EV 3.7 kW overnight,155.34
+2025,EV 11 kW plugged 24 h,160.62
+2025,"battery saving, margin 0 ct",189.63
+2025,"battery saving, margin 2 ct",183.39
+2025,"battery saving, margin 4 ct",177.3
+2025,battery 5 kWh / 2.5 kW saving,123.82
+2025,battery 15 kWh / 7.5 kW saving,228.82
+Nov25-Oct26,HP store 0 kWh_th,0.0
+Nov25-Oct26,HP store 5 kWh_th,91.0
+Nov25-Oct26,HP store 10 kWh_th,139.29
+Nov25-Oct26,HP store 20 kWh_th,192.22
+Nov25-Oct26,HP store 40 kWh_th,236.97
+Nov25-Oct26,EV 11 kW overnight,137.14
+Nov25-Oct26,EV 3.7 kW overnight,154.86
+Nov25-Oct26,EV 11 kW plugged 24 h,221.2
+Nov25-Oct26,"battery saving, margin 0 ct",253.67
+Nov25-Oct26,"battery saving, margin 2 ct",247.01
+Nov25-Oct26,"battery saving, margin 4 ct",240.43
+Nov25-Oct26,battery 5 kWh / 2.5 kW saving,161.94
+Nov25-Oct26,battery 15 kWh / 7.5 kW saving,310.75

@@ -1,0 +1,5 @@
+window,base_dynamic_minus_fixed,ev_unmanaged_dynamic_minus_fixed,ev_smart_saving,ev_smart_vs_fixed,hp_unmanaged_dynamic_minus_fixed,hp_smart_saving,household_fixed,household_dynamic_unmanaged,household_dynamic_smart,battery_saving_full_household,battery_saving_base_only,battery_breakeven_capex_eur
+2023,14.55,84.98,149.4,64.42,77.47,95.87,3441.43,3618.43,3373.16,119.1,102.45,1236.0
+2024,14.47,93.36,146.22,52.86,50.58,95.45,3188.86,3347.27,3105.59,135.33,112.98,1405.0
+2025,20.6,103.63,142.81,39.18,97.96,127.51,3534.89,3757.08,3486.76,183.39,147.11,1904.0
+Nov25-Oct26,4.92,105.5,137.14,31.65,-9.17,139.29,3869.19,3970.43,3694.0,247.01,195.13,2564.0
